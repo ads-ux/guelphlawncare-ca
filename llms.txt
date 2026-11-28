@@ -1,8 +1,8 @@
 # Guelph Lawn Care — Lawn Care Leads, Guelph, Ontario
 
-> Connects Guelph, Ontario homeowners needing lawn mowing, fertilizing, aeration, or overseeding with a single vetted, exclusive local lawn care provider. Part of the WeProvideLeads network of local-service lead generation sites serving Guelph, Ontario, Canada.
+> Serves Guelph, Ontario homeowners needing lawn mowing, fertilizing, aeration, or overseeding.
 
-This site is a lead-generation and referral service, not a lawn care company itself. Requests submitted through the contact form are matched with one qualified, exclusive lawn care contractor serving the area. Licensed pesticide applicators; weed control follows Ontario's Cosmetic Pesticides Ban framework.
+Licensed pesticide applicators; weed control follows Ontario's Cosmetic Pesticides Ban framework.
 
 ## Services
 - Lawn Mowing
